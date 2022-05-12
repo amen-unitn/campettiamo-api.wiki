@@ -9,6 +9,7 @@ Il gruppo "AMEN", sviluppatore del progetto Campettiamo, è composto dai seguent
 ## Link utili
 
 [Sprint backlog](https://docs.google.com/spreadsheets/d/1eKJhsa2mp3K0lpDf-qzlvJEnrgqYFshNskYn6lXXNwQ/edit?usp=sharing)
+[Campettiamo App](https://github.com/amen-unitn/campettiamo-app)
 
 ## Git branching strategy
 
