@@ -11,5 +11,5 @@ Il progetto si basa sulla realizzazione di un'applicazione per dispositivi mobil
 ## Link utili
 - [Sprint backlog spreadsheet](https://docs.google.com/spreadsheets/d/1eKJhsa2mp3K0lpDf-qzlvJEnrgqYFshNskYn6lXXNwQ/edit?usp=sharing)
 - [UI repository](https://github.com/amen-unitn/campettiamo-app.git)
-- [Documentazioni API](https://campettiamo.docs.apiary.io/)
+- [Documentazione API](https://campettiamo.docs.apiary.io/)
 - [Backend Heroku](https://campettiamo.herokuapp.com/)
