@@ -3,7 +3,7 @@
 ## Git branching strategy
 Come strategia principale abbiamo seguito queste linee guida:
  - Se le aggiunte / modifiche del codice erano già state testate e considerate funzionanti, il commit poteva essere tranquillamente effettuato nel branch principale [`dev`](https://github.com/amen-unitn/campettiamo-api/tree/dev);
- - Se le aggiunte / modifiche del codice erano nuove oppure non si era sicuri dell'effettiva correttezza del lavoro fatto, lo si riportava in un branch separato. Questo in genere prendeva il nome del "creatore" seguito da note riguardanti le nuove funzionalità (i.e. `"autore/note"` oppure `"autore-note"`);
+ - Se le aggiunte / modifiche del codice erano nuove oppure non si era sicuri dell'effettiva correttezza del lavoro fatto, lo si riportava in un branch separato. Questo in genere prendeva il nome del "creatore" seguito da note riguardanti le nuove funzionalità (i.e. `"autore/note"` oppure `"autore-note"`) o informazioni sul tipo di modifica (i.e. `"feature/note"`);
  - Periodicamente si controllava mediante il comando `"git fetch"` per essere sicuri di non fare un commit con codice obsoleto;
 
 ## Product Backlog
