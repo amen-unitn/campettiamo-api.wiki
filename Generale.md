@@ -17,4 +17,4 @@ Per *"testato"* s'intende che è stato verificato che il codice funzioni ma che 
 
 ## Definition of Almost Done
 La nostra definizione di **Almost Done** è: 
-> *"Il codice è documentato da ogni componente del gruppo, è stato testato in maniera semplice, veloce non strutturata e prima dell'utilizzo dev'essere testato in maniera più intensiva."*.
+> *"Il codice è documentato da ogni componente del gruppo, è stato testato in maniera semplice, veloce, non strutturata e prima dell'utilizzo da parte dell'utente finale/committente dev'essere testato in maniera più intensiva."*.
