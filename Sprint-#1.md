@@ -13,6 +13,8 @@ Per stabilire il numero di ore necessarie per ogni singola user story, abbiamo d
 ## Test cases
 [Link spreadsheet](https://docs.google.com/spreadsheets/d/1eKJhsa2mp3K0lpDf-qzlvJEnrgqYFshNskYn6lXXNwQ/view#gid=731336258)
 ## Sprint review
+Analizzando, un'ora prima della deadline del primo sprint, che cosa è stato fatto, è emerso che:
+- Non siamo riusciti a completare tutte le fasi definite nello Sprint Backlog in quanto il tempo previsto si è rivelato insufficiente. Non avendo aggiornato quotidiamente il backlog, non è stato possibile rendersi conto dopo pochi giorni che avevamo sovrastimato le nostre capacità. Ce ne siamo resi conto negli ultimi tre giorni.
 ## Product backlog refinement
 ## Sprint retrospective
 ### Cosa ha funzionato
