@@ -7,6 +7,7 @@ Come strategia principale abbiamo seguito queste linee guida:
  - Periodicamente si controllava mediante il comando `"git fetch"` per essere sicuri di non fare un commit con codice obsoleto;
 
 ## Product Backlog
+Nel [Product Backlog](https://docs.google.com/spreadsheets/d/1eKJhsa2mp3K0lpDf-qzlvJEnrgqYFshNskYn6lXXNwQ/edit?usp=sharing) è presente sia il `Product Backlog` che lo `Sprint Backlog`
 
 ## Definition of Done
 Dato lo scopo dello Sprint attuale e prossimo assegnato dai committenti del corso e che la fase di testing vero e proprio delle APIs si svolgera nel prossimo Sprint (Sprint #2), possiamo dire che la nostra definizione di **Done** è: 
