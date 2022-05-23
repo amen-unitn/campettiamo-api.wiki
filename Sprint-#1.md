@@ -8,7 +8,7 @@ Il goal del primo sprint consiste nel mettere a disposizione del committente le 
 - *ANNULLA PRENOTAZIONI*
 - *PAGAMENTO PRENOTAZIONE*
 ## Sprint Planning
-Per stabilire il numero di ore necessarie per ogni singola user story, abbiamo diviso queste in più fasi, assegnando a ciascuna un numero di ore tramite il metodo del poker. Abbiamo poi valutato quanto tempo ognuno di noi avesse a disposizione (circa 20 ore) e definito in maniera più rigorosa i Tasks  Abbiamo quindi deciso di dividerci il lavoro su base primariamente volontaria, ponendo attenzione sullo scegliere tasks diversificati tra loro, in particolare ognuno ha dovuto scegliere almeno una API e una UI da implementare.  
+Per stabilire il numero di ore necessarie per ogni singola user story, abbiamo diviso queste in più fasi, assegnando a ciascuna un numero di ore tramite il metodo del poker. Abbiamo poi valutato quanto tempo ognuno di noi avesse a disposizione (circa 20 ore) e definito in maniera più rigorosa i tasks.  Abbiamo quindi deciso di dividerci il lavoro su base primariamente volontaria, ponendo attenzione sullo scegliere tasks diversificati tra loro, in particolare ognuno ha dovuto scegliere almeno una API e una UI da implementare.  
 [Link Sprint Backlog](https://docs.google.com/spreadsheets/d/1eKJhsa2mp3K0lpDf-qzlvJEnrgqYFshNskYn6lXXNwQ/view#gid=731408362)
 ## Test cases
 [Link spreadsheet](https://docs.google.com/spreadsheets/d/1eKJhsa2mp3K0lpDf-qzlvJEnrgqYFshNskYn6lXXNwQ/view#gid=731336258)
