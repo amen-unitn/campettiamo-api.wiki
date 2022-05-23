@@ -25,3 +25,6 @@ Per prima cosa abbiamo preso in mano il product backlog e abbiamo considerato le
 ### Cosa non ha funzionato
 - **planning**: deve essere fatta una migliore pianificazione delle ore visto quanto è stato il tempo necessario a completare le singole fasi delle user story per questo sprint. Bisogna prendere in considerazione il fatto che le competenze non sono allineate tra i vari membri del team e che ogni volta che uno di essi comincia a fare qualcosa che non ha fatto prima (e.g. API, UI, test, ...), sebbene abbia seguito l'avanzamento complessivo, ha difficoltà maggiori rispetto a chi ha già espletato dei compiti affini in fasi precedenti.
 - **aggiornamento dello sprint backlog**: è noioso, ma va fatto ogni giorno per vedere cosa si riuscirà effettivamente a fare ed aggiornare a tempo debito previsioni e/o pianificazioni troppo ottimistiche fatte precedentemente. Inserire delle dinamiche di gamification per invogliare gli sviluppatori ad aggiornare spesso lo spreadsheet potrebbe essere interessante, qualora ce ne fosse il tempo (non è il caso di questo progetto)
+
+## Documento di riepilogo meeting
+Abbiamo deciso di tenere un log/riepilogo di ciò che è stato discusso nei meeting: [link](https://docs.google.com/document/d/14DnROSQ2myq8qyhFkPrpeEQRTKHY31W8U_BcfFsczg4)
