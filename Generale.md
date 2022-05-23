@@ -14,3 +14,7 @@ Dato lo scopo dello Sprint attuale e prossimo assegnato dai committenti del cors
 > *"Il codice è testato e documentato da ogni componente del gruppo ed è pronto per l'utilizzo"*.
 
 Per *"testato"* s'intende che è stato verificato che il codice funzioni ma che possono esserci possibili modifiche ed ottimizzazioni future
+
+## Definition of Almost Done
+La nostra definizione di **Almost Done** è: 
+> *"Il codice è documentato da ogni componente del gruppo, è stato testato in maniera semplice, veloce non strutturata e prima dell'utilizzo dev'essere testato in maniera più intensiva."*.
