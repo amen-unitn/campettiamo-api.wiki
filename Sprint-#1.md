@@ -16,6 +16,7 @@ Per stabilire il numero di ore necessarie per ogni singola user story, abbiamo d
 Analizzando, un'ora prima della deadline del primo sprint, che cosa è stato fatto, è emerso che:
 - Non siamo riusciti a completare tutte le fasi definite nello Sprint Backlog in quanto il tempo previsto si è rivelato insufficiente. Non avendo aggiornato quotidiamente il backlog, non è stato possibile rendersi conto dopo pochi giorni che avevamo sovrastimato le nostre capacità. Ce ne siamo resi conto negli ultimi tre giorni.
 ## Product backlog refinement
+Per prima cosa abbiamo preso in mano il product backlog e abbiamo considerato le varie parti di cui si compone il progetto: frontend (app mobile) + backend (API e interazione col database); successiavamente per ogni user story, date le sue componenti abbiamo stabilito quali fasi fossero necessarie per ciascuna di esse. Infine abbiamo aggiunto anche documentazione e testing per ogni user story
 ## Sprint retrospective
 ### Cosa ha funzionato
 - **suddivisione del lavoro**: dividere la user story in più fasi, scegliendo chi fa che cosa si è dimostrato assai utile e conveniente. Non ci sono stati momenti in cui qualcuno non sapeva che cosa fare, che sono una delle peggiori cause di perdita di tempo.
