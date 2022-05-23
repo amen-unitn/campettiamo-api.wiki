@@ -13,7 +13,7 @@ Nel [Product Backlog](https://docs.google.com/spreadsheets/d/1eKJhsa2mp3K0lpDf-q
 Dato lo scopo dello Sprint attuale e prossimo assegnato dai committenti del corso e che la fase di testing vero e proprio delle APIs si svolgera nel prossimo Sprint (Sprint #2), possiamo dire che la nostra definizione di **Done** è: 
 > *"Il codice è testato e documentato da ogni componente del gruppo ed è pronto per l'utilizzo"*.
 
-Per *"testato"* s'intende che è stato verificato che il codice funzioni ma che possono esserci possibili modifiche ed ottimizzazioni future
+Per *"testato"* s'intende che è stato verificato che il codice funzioni, superando i test cases, ma che possono esserci modifiche ed ottimizzazioni future, dovute a fattori che non siano un funzionamento errato
 
 ## Definition of Almost Done
 La nostra definizione di **Almost Done** è: 
