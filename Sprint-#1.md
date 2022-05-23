@@ -8,6 +8,7 @@ Il goal del primo sprint consiste nel mettere a disposizione del committente le 
 - ANNULLA PRENOTAZIONI
 - PAGAMENTO PRENOTAZIONE
 ## Sprint Planning
+[Link Sprint Backlog](https://docs.google.com/spreadsheets/d/1eKJhsa2mp3K0lpDf-qzlvJEnrgqYFshNskYn6lXXNwQ/view#gid=731408362)
 ## Test cases
 [Link spreadsheet](https://docs.google.com/spreadsheets/d/1eKJhsa2mp3K0lpDf-qzlvJEnrgqYFshNskYn6lXXNwQ/view#gid=731336258)
 ## Sprint review
