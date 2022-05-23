@@ -9,6 +9,7 @@ Il goal del primo sprint consiste nel mettere a disposizione del committente le 
 - PAGAMENTO PRENOTAZIONE
 ## Sprint Planning
 ## Test cases
+[Link spreadsheet](https://docs.google.com/spreadsheets/d/1eKJhsa2mp3K0lpDf-qzlvJEnrgqYFshNskYn6lXXNwQ/view#gid=731336258)
 ## Sprint review
 ## Product backlog refinement
 ## Sprint retrospective
