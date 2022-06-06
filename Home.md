@@ -31,6 +31,5 @@ Il progetto si basa sulla realizzazione di un'applicazione per dispositivi mobil
 |---|---|---|
 | marco.gialli@gmail.com | rM4JNvJtSf | Gestore |
 | toni.ricciardi@gmail.com | 12345 | Gestore |
-| alberta.verdi@gmail.com | AccessoSegreto22 | Gestore |
-| luca.bianchi@gmail.com | sda68eWka#2 | Gestore |
-| gianni.verdi@gmail.com | suPVu5ckA9 | Gestore |
+| marzio.manco@gmail.com | 1Ia4B61q9V | Gestore |
+| luca.enoch@gmail.com | h1osEz7JjA | Gestore |
