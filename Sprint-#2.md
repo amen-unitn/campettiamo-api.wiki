@@ -1,6 +1,6 @@
 ## Goal
 
-Lo scopo di questo [`Sprint #2`](https://github.com/amen-unitn/campettiamo-api/wiki/Sprint-%232) è stato quello di implementare e testare tutte le funzionalità da noi introdotte.
+Lo scopo di questo [`Sprint #2`](https://github.com/amen-unitn/campettiamo-api/releases/tag/sprint-2) è stato quello di implementare e testare tutte le funzionalità da noi introdotte.
 È stato implementato il controllo dell'accesso a tutti i metodi alle sole tipologie di utenti autorizzate. Solo determinati utenti potranno avere accesso a funzionalità particolari come, per esempio, un `GESTORE` potrà creare un nuovo campo mentre un `UTENTE` no.
 
 Abbiamo diviso in categorie il lavoro fatto e per ognuno di esse abbiamo specificato quale `User Story` riguarda.
@@ -55,13 +55,13 @@ In questo sprint siamo riusciti a sistemare le difficoltà affrontate nella prec
 
 ## Sprint review
 
-Analizzando, il giorno prima della deadline dello [`Sprint #2`](https://github.com/amen-unitn/campettiamo-api/wiki/Sprint-%232), che cosa è stato fatto, è emerso che:
+Analizzando, il giorno prima della deadline dello [`Sprint #2`](https://github.com/amen-unitn/campettiamo-api/releases/tag/sprint-2), che cosa è stato fatto, è emerso che:
 
 - Siamo riusciti a completare tutto ciò che ci eravamo prefissati apparte alcuni particolari
 - In `GESTISCI CAMPO` abbiamo notato che effettuare la modifica di uno slot risultava rischiosa, quindi abbiamo deciso che se si vuole modificare uno slot è neccessario eliminare quello esistente per poi procedere alla creazione di quello nuovo
 - In `PRENOTA CAMPO` abbiamo deciso di integrare il pagamento della prenotazione come condizione neccessaria alla conferma della stessa. In questa release, in caso di cancellazione di una prenotazione, non è stato implementato il rimborso del credito. Questo ci ha portati a rimuovere dall'idea originale la funzione dell'eliminazione automatica delle prenotazioni non confermate
 - Sempre in `PRENOTA CAMPO` abbiamo deciso di permettere di effettuare solo la prenotazione dell'intero campo. Questo differice dalla nostra idea iniziale di permettere la prenotazione del campo per persona o squadra
-- Nel precedente [`Sprint #1`](https://github.com/amen-unitn/campettiamo-api/wiki/Sprint-%231) abbiamo implementato la funzione in `INFORMAZIONI CAMPO` che ci permetteva di ottenere l'immagine del campo, ottenuta dalle `API di Google Maps`. In questo [`Sprint #2`](https://github.com/amen-unitn/campettiamo-api/wiki/Sprint-%232) non siamo riusciti ad implementarlo nel lato `Front-End` dato che i metodi forniti da `React Native` non ce lo hanno permesso.
+- Nel precedente [`Sprint #1`](https://github.com/amen-unitn/campettiamo-api/wiki/Sprint-%231) abbiamo implementato la funzione in `INFORMAZIONI CAMPO` che ci permetteva di ottenere l'immagine del campo, ottenuta dalle `API di Google Maps`. In questo [`Sprint #2`](https://github.com/amen-unitn/campettiamo-api/releases/tag/sprint-2) non siamo riusciti ad implementarlo nel lato `Front-End` dato che i metodi forniti da `React Native` non ce lo hanno permesso.
 
 ## Product backlog refinement
 
@@ -79,6 +79,6 @@ Infine abbiamo integrato documentazione e testing per ogni user story completata
 
 - **meeting frequenti**: tenersi aggiornati sull'avanzamento dei lavori
 
-- **planning**: siamo riusciti ad organizzarci meglio aiutandoci a vicenda per risolvere quelle lacune di competenze e conoscenza così da velocizzare lo svolgimento dello [`Sprint #2`](https://github.com/amen-unitn/campettiamo-api/wiki/Sprint-%232) ed allo stesso tempo apprendere nuove nozioni dai colleghi
+- **planning**: siamo riusciti ad organizzarci meglio aiutandoci a vicenda per risolvere quelle lacune di competenze e conoscenza così da velocizzare lo svolgimento dello [`Sprint #2`](https://github.com/amen-unitn/campettiamo-api/releases/tag/sprint-2) ed allo stesso tempo apprendere nuove nozioni dai colleghi
 
 - **aggiornamento dello sprint backlog**: siamo riusciti ad aggiornare lo [`Sprint Backlog`](https://docs.google.com/spreadsheets/d/1eKJhsa2mp3K0lpDf-qzlvJEnrgqYFshNskYn6lXXNwQ/edit?usp=sharing) più frequentemente rispetto al precedente [`Sprint #1`](https://github.com/amen-unitn/campettiamo-api/wiki/Sprint-%231) anche se non quotidianamente
