@@ -13,6 +13,7 @@ Il progetto si basa sulla realizzazione di un'applicazione per dispositivi mobil
 - [UI repository](https://github.com/amen-unitn/campettiamo-app.git)
 - [Documentazione API](https://campettiamo.docs.apiary.io/)
 - [Backend Heroku](https://campettiamo.herokuapp.com/)
+- [Video demo](https://drive.google.com/file/d/1ogk0NEIqjDr08cbFaQEB6rDZN_-RV1o0/view?usp=sharing)
 
 ## Account con i quali è possibile usare API / Front-End
 ### Utenti
