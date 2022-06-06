@@ -29,7 +29,7 @@ Il progetto si basa sulla realizzazione di un'applicazione per dispositivi mobil
 ### Gestori
 | Email | Password | Tipologia |
 |---|---|---|
-| mario.rossi@gmail.com | 12345 | Gestore |
+| marco.gialli@gmail.com | rM4JNvJtSf | Gestore |
 | strade.otto@gmail.com | mtxNH2CbtD | Gestore |
 | alberta.verdi@gmail.com | AccessoSegreto22 | Gestore |
 | luca.bianchi@gmail.com | sda68eWka#2 | Gestore |
