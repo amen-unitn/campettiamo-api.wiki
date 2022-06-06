@@ -5,7 +5,7 @@ Lo scopo di questo [Sprint #2](https://github.com/amen-unitn/campettiamo-api/wik
 
 Abbiamo diviso in categorie il lavoro fatto e per ognuno di esse abbiamo specificato quale User Story implementa.
 
-- ### **TESTING**
+- ### **Testing**
     - *CERCA CAMPO*
     - *PRENOTA CAMPO*
     - *INFORMAZIONI CAMPO*
@@ -40,6 +40,7 @@ Abbiamo diviso in categorie il lavoro fatto e per ognuno di esse abbiamo specifi
     - *ACCESSO*
     - *RECUPERO CREDENZIALI*
     - *GESTISCI DISPONIBILITÀ*
+    - ~~*CONFERMA PRENOTAZIONE*~~ (Rimosso)
 
 Abbiamo impostato le GITHUB ACTIONS (CICD) per eseguire i test automaticamente ad ogni commit.
 
@@ -50,7 +51,7 @@ In questo sprint siamo riusciti a sistemare le difficoltà affrontate nella prec
 
 ## Test cases
 
-[Spreedshort dei test case](https://docs.google.com/spreadsheets/d/1eKJhsa2mp3K0lpDf-qzlvJEnrgqYFshNskYn6lXXNwQ/edit?usp=sharing)
+[Spreadsheet dei test case](https://docs.google.com/spreadsheets/d/1eKJhsa2mp3K0lpDf-qzlvJEnrgqYFshNskYn6lXXNwQ/edit?usp=sharing)
 
 ## Sprint review
 
