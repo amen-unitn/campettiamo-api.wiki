@@ -13,3 +13,10 @@ Il progetto si basa sulla realizzazione di un'applicazione per dispositivi mobil
 - [UI repository](https://github.com/amen-unitn/campettiamo-app.git)
 - [Documentazione API](https://campettiamo.docs.apiary.io/)
 - [Backend Heroku](https://campettiamo.herokuapp.com/)
+
+## Utenti con i quali è possibile usare API / front-end
+| Email | Password |
+|---|---|
+| mario.rossi@gmail.com | 12345 |
+| strade.otto@gmail.com | mtxNH2CbtD |
+| alberta.verdi@gmail.com | AccessoSegreto22 |
