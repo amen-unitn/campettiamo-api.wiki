@@ -1,9 +1,9 @@
 ## Goal
 
-Lo scopo di questo [Sprint #2](https://github.com/amen-unitn/campettiamo-api/wiki/Sprint-%232) è stato quello di implementare e testare tutte le funzionalità da noi introdotte.
-È stato implementato il controllo dell'accesso a tutti i metodi alle sole tipologie di utenti autorizzate. Si ha quindi che solo determinati utenti potranno avere accesso a funzionalità particolari come, per esempio, un GESTORE potrà creare un nuovo campo mentre un UTENTE no.
+Lo scopo di questo [`Sprint #2`](https://github.com/amen-unitn/campettiamo-api/wiki/Sprint-%232) è stato quello di implementare e testare tutte le funzionalità da noi introdotte.
+È stato implementato il controllo dell'accesso a tutti i metodi alle sole tipologie di utenti autorizzate. Si ha quindi che solo determinati utenti potranno avere accesso a funzionalità particolari come, per esempio, un `GESTORE` potrà creare un nuovo campo mentre un `UTENTE` no.
 
-Abbiamo diviso in categorie il lavoro fatto e per ognuno di esse abbiamo specificato quale User Story implementa.
+Abbiamo diviso in categorie il lavoro fatto e per ognuno di esse abbiamo specificato quale `User Story` implementa.
 
 - ### **Testing**
     - *CERCA CAMPO*
@@ -42,12 +42,12 @@ Abbiamo diviso in categorie il lavoro fatto e per ognuno di esse abbiamo specifi
     - *GESTISCI DISPONIBILITÀ*
     - ~~*CONFERMA PRENOTAZIONE*~~ (Rimosso)
 
-Abbiamo impostato le GITHUB ACTIONS (CICD) per eseguire i test automaticamente ad ogni commit.
+Abbiamo impostato le `GITHUB ACTIONS (CICD)` per eseguire i test automaticamente ad ogni commit.
 
 ## Sprint Planning
 
-La strategia utilizzata è stata pressoché identica al precedente [Sprint #1](https://github.com/amen-unitn/campettiamo-api/wiki/Sprint-%231).
-In questo sprint siamo riusciti a sistemare le difficoltà affrontate nella precedente run e siamo riusciti a mantenere aggiornato lo [Sprint Backlog](https://docs.google.com/spreadsheets/d/1eKJhsa2mp3K0lpDf-qzlvJEnrgqYFshNskYn6lXXNwQ/edit?usp=sharing).
+La strategia utilizzata è stata pressoché identica al precedente [`Sprint #1`](https://github.com/amen-unitn/campettiamo-api/wiki/Sprint-%231).
+In questo sprint siamo riusciti a sistemare le difficoltà affrontate nella precedente run e siamo riusciti a mantenere aggiornato lo [`Sprint Backlog`](https://docs.google.com/spreadsheets/d/1eKJhsa2mp3K0lpDf-qzlvJEnrgqYFshNskYn6lXXNwQ/edit?usp=sharing).
 
 ## Test cases
 
@@ -57,7 +57,7 @@ In questo sprint siamo riusciti a sistemare le difficoltà affrontate nella prec
 
 ## Product backlog refinement
 
-Abbiamo recuperato e ultimato le componenti delle user story non completate del precedente [Sprint #1](https://github.com/amen-unitn/campettiamo-api/wiki/Sprint-%231) e terminato la parte frontend del nostro software.
+Abbiamo recuperato e ultimato le componenti delle user story non completate del precedente [`Sprint #1`](https://github.com/amen-unitn/campettiamo-api/wiki/Sprint-%231) e terminato la parte frontend del nostro software.
 
 Infine abbiamo integrato documentazione e testing per ogni user story completata.
 
@@ -71,6 +71,6 @@ Infine abbiamo integrato documentazione e testing per ogni user story completata
 
 - **meeting frequenti**: tenersi aggiornati sull'avanzamento dei lavori
 
-- **planning**: siamo riusciti ad organizzarci meglio aiutandoci a vicenda per risolvere quelle lacune di competenze e conoscenze così da velocizzare lo svolgimento dello Sprint ed allo stesso tempo apprendere nuove nozioni dai colleghi
+- **planning**: siamo riusciti ad organizzarci meglio aiutandoci a vicenda per risolvere quelle lacune di competenze e conoscenze così da velocizzare lo svolgimento dello [`Sprint #2`](https://github.com/amen-unitn/campettiamo-api/wiki/Sprint-%232) ed allo stesso tempo apprendere nuove nozioni dai colleghi
 
-- **aggiornamento dello sprint backlog**: siamo riusciti ad aggiornare lo [Sprint Backlog](https://docs.google.com/spreadsheets/d/1eKJhsa2mp3K0lpDf-qzlvJEnrgqYFshNskYn6lXXNwQ/edit?usp=sharing) più frequentemente rispetto al precedente [Sprint #1](https://github.com/amen-unitn/campettiamo-api/wiki/Sprint-%231) anche se non quotidianamente
+- **aggiornamento dello sprint backlog**: siamo riusciti ad aggiornare lo [`Sprint Backlog`](https://docs.google.com/spreadsheets/d/1eKJhsa2mp3K0lpDf-qzlvJEnrgqYFshNskYn6lXXNwQ/edit?usp=sharing) più frequentemente rispetto al precedente [`Sprint #1`](https://github.com/amen-unitn/campettiamo-api/wiki/Sprint-%231) anche se non quotidianamente
