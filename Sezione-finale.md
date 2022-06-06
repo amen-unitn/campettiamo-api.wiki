@@ -1,4 +1,5 @@
 # Diagramma infrastrutturale deploy finale
+![image](https://user-images.githubusercontent.com/36733534/172198226-482e8726-0e94-4c80-a7ae-56ad6c96592f.png)
 
 # CI/CD
 Abbiamo predisposto una github action che viene eseguita ad ogni push sul branch dev. In questa action vengono eseguiti tutti i test definiti per le API nel file test.js, tramite il modulo supertest/jest. L'action ha successo o fallisce in base alla riuscita dei test.
