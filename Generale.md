@@ -5,7 +5,7 @@ Abbiamo deciso di suddividere il progetto `Campettiamo` in due repository, uno p
 - [`.github/workflows`](https://github.com/amen-unitn/campettiamo-api/tree/dev/.github/workflows): Contiene le configurazioni della [`GitHub Action`](https://github.com/amen-unitn/campettiamo-api/actions/workflows/node.js.yml)
 - [`.env`](https://github.com/amen-unitn/campettiamo-api/blob/dev/.env): Contiene alcune variabili globali usate dalle funzioni
 - [`api.js`](https://github.com/amen-unitn/campettiamo-api/blob/dev/api.js): Contiente tutte le APIs principali del nostro progetto
-- [`auth.js`](https://github.com/amen-unitn/campettiamo-api/blob/dev/auth.js): Contiene le funzioni adibite all'autenticazione degli utenti
+- [`auth.js`](../../blob/dev/auth.js): Contiene le funzioni adibite all'autenticazione degli utenti
 - [`db-models.js`](https://github.com/amen-unitn/campettiamo-api/blob/dev/db-model.js): Contiene le funzioni su cui si basano le APIs sopra specificate
 - [`email.js`](https://github.com/amen-unitn/campettiamo-api/blob/dev/email.js): Contiene la funzione di supporto utilizzata per inviare le mail per il recupero password
 - [`main.js`](https://github.com/amen-unitn/campettiamo-api/blob/dev/main.js): Contiene la funzione per l'avvio del server
