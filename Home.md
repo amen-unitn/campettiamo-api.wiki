@@ -14,7 +14,7 @@ Il progetto si basa sulla realizzazione di un'applicazione per dispositivi mobil
 - [Documentazione API](https://campettiamo.docs.apiary.io/)
 - [Backend Heroku](https://campettiamo.herokuapp.com/)
 
-## Account con i quali è possibile usare API / front-end
+## Account con i quali è possibile usare API / Front-End
 | Email | Password | Tipologia |
 |---|---|---|
 | mario.rossi@gmail.com | 12345 | Utente |
