@@ -14,7 +14,7 @@ Il progetto si basa sulla realizzazione di un'applicazione per dispositivi mobil
 - [Documentazione API](https://campettiamo.docs.apiary.io/)
 - [Backend Heroku](https://campettiamo.herokuapp.com/)
 
-## Utenti con i quali è possibile usare API / front-end
+## Account con i quali è possibile usare API / front-end
 | Email | Password | Tipologia |
 |---|---|---|
 | mario.rossi@gmail.com | 12345 | Utente |
@@ -24,3 +24,11 @@ Il progetto si basa sulla realizzazione di un'applicazione per dispositivi mobil
 | gianni.verdi@gmail.com | suPVu5ckA9 | Utente |
 | a.neroni95@gmail.com | 6C9pBp1WeC | Utente |
 | bepi.rossi@gmail.com | 12345 | Utente |
+
+| Email | Password | Tipologia |
+|---|---|---|
+| mario.rossi@gmail.com | 12345 | Gestore |
+| strade.otto@gmail.com | mtxNH2CbtD | Gestore |
+| alberta.verdi@gmail.com | AccessoSegreto22 | Gestore |
+| luca.bianchi@gmail.com | sda68eWka#2 | Gestore |
+| gianni.verdi@gmail.com | suPVu5ckA9 | Gestore |
