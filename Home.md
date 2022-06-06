@@ -6,7 +6,7 @@ Il gruppo "[`AMEN`](https://github.com/amen-unitn)", sviluppatore del progetto `
 - [Nicola Bernardi](https://github.com/nicolabernardi) (213866)
 
 ## Project Idea
-Il progetto si basa sulla realizzazione di un'applicazione per dispositivi mobili, con una possibile estensione su Web, allo scopo di poter permettere agli utenti di usufruire della possibilità di prenotare campetti da calcio o da basket (estendibile successivamente ad altre tipologie) disponibili in tutto il territorio, previa registrazione dei quest'ultimo da parte del gestore.
+Il progetto si basa sulla realizzazione di un'applicazione per dispositivi mobili, con una possibile estensione su Web, allo scopo di poter permettere agli `UTENTI` di usufruire della possibilità di prenotare campetti da calcio o da basket (estendibile successivamente ad altre tipologie) disponibili in tutto il territorio, previa registrazione dei quest'ultimo da parte del `GESTORE`.
 
 ## Link utili
 - [Sprint backlog spreadsheet](https://docs.google.com/spreadsheets/d/1eKJhsa2mp3K0lpDf-qzlvJEnrgqYFshNskYn6lXXNwQ/edit?usp=sharing)
