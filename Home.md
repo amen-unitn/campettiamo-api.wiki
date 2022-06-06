@@ -15,6 +15,7 @@ Il progetto si basa sulla realizzazione di un'applicazione per dispositivi mobil
 - [Backend Heroku](https://campettiamo.herokuapp.com/)
 
 ## Account con i quali è possibile usare API / Front-End
+### Utenti
 | Email | Password | Tipologia |
 |---|---|---|
 | mario.rossi@gmail.com | 12345 | Utente |
@@ -25,6 +26,7 @@ Il progetto si basa sulla realizzazione di un'applicazione per dispositivi mobil
 | a.neroni95@gmail.com | 6C9pBp1WeC | Utente |
 | bepi.rossi@gmail.com | 12345 | Utente |
 
+### Gestori
 | Email | Password | Tipologia |
 |---|---|---|
 | mario.rossi@gmail.com | 12345 | Gestore |
