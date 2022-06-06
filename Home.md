@@ -29,7 +29,7 @@ Il progetto si basa sulla realizzazione di un'applicazione per dispositivi mobil
 ### Gestori
 | Email | Password | Tipologia |
 |---|---|---|
+| luca.enoch@gmail.com | h1osEz7JjA | Gestore |
+| marzio.manco@gmail.com | 1Ia4B61q9V | Gestore |
 | marco.gialli@gmail.com | rM4JNvJtSf | Gestore |
 | toni.ricciardi@gmail.com | 12345 | Gestore |
-| marzio.manco@gmail.com | 1Ia4B61q9V | Gestore |
-| luca.enoch@gmail.com | h1osEz7JjA | Gestore |
