@@ -13,4 +13,4 @@ In aggiunta a questo, sono stati utilizzati i seguenti servizi:
 
 # Conclusioni
 
-Questo progetto ci ha insegnato l'importanza del lavorare in gruppo in particolare abbiamo potuto sperimentare concretamente una pianificazione puntuale del lavoro sia essenziale per la buona riuscita di un progetto. Abbiamo potuto apprezzare la flessibilità che la metodologia Agile: anche operando delle modifiche al backlog in corso d'opera - come succede nelle situazioni reali, ove difficilmente il committente/cliente approva sempre tutto - si riesce ad avanzare nello sviluppo, senza ricadute su quanto già implementato e testato.
+Questo progetto ci ha insegnato l'importanza del lavorare in gruppo. In particolare abbiamo potuto sperimentare concretamente come una pianificazione puntuale del lavoro sia essenziale per la buona riuscita di un progetto. Abbiamo apprezzato la flessibilità offerta dalla metodologia Agile: anche operando delle modifiche al backlog in corso d'opera - come succede nelle situazioni reali, ove difficilmente il committente/cliente approva sempre tutto - si riesce ad avanzare nello sviluppo, senza ricadute su quanto già implementato e testato.
