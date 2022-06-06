@@ -1,9 +1,9 @@
 ## Team Members
 Il gruppo "[`AMEN`](https://github.com/amen-unitn)", sviluppatore del progetto `Campettiamo`, è composto dai seguenti membri:
-- [Alex Callegaro](https://github.com/ale-0x)
-- [Mattia Franzin](https://github.com/Mattia2700)
-- [Enrico Stradiotto](https://github.com/StradeUni)
-- [Nicola Bernardi](https://github.com/nicolabernardi)
+- [Alex Callegaro](https://github.com/ale-0x) (210534)
+- [Mattia Franzin](https://github.com/Mattia2700) (209456)
+- [Enrico Stradiotto](https://github.com/StradeUni) (213505)
+- [Nicola Bernardi](https://github.com/nicolabernardi) (213866)
 
 ## Project Idea
 Il progetto si basa sulla realizzazione di un'applicazione per dispositivi mobili, con una possibile estensione su Web, allo scopo di poter permettere agli utenti di usufruire della possibilità di prenotare campetti da calcio o da basket (estendibile successivamente ad altre tipologie) disponibili in tutto il territorio, previa registrazione dei quest'ultimo da parte del gestore.
