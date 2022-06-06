@@ -38,4 +38,5 @@ Il progetto si basa sulla realizzazione di un'applicazione per dispositivi mobil
 
 ### Credenziali Paypal da usare (sandbox)
 | Email | Password |
+|---|---|
 | sb-xsoni16807481@personal.example.com | 12345678 |
