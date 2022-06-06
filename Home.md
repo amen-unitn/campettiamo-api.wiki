@@ -32,5 +32,6 @@ Il progetto si basa sulla realizzazione di un'applicazione per dispositivi mobil
 | luca.enoch@gmail.com | h1osEz7JjA | Gestore |
 | marzio.manco@gmail.com | 1Ia4B61q9V | Gestore |
 | massimo.freddo@gmail.com | 12345 | Gestore |
+| alex.zanardi@gmail.com| AccessoSegreto22 | Gestore |
 | marco.gialli@gmail.com | rM4JNvJtSf | Gestore |
 | toni.ricciardi@gmail.com | 12345 | Gestore |
