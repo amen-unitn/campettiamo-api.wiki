@@ -35,3 +35,7 @@ Il progetto si basa sulla realizzazione di un'applicazione per dispositivi mobil
 | alex.zanardi@gmail.com| AccessoSegreto22 | Gestore |
 | marco.gialli@gmail.com | rM4JNvJtSf | Gestore |
 | toni.ricciardi@gmail.com | 12345 | Gestore |
+
+### Credenziali Paypal da usare (sandbox)
+| Email | Password |
+| sb-xsoni16807481@personal.example.com | 12345678 |
