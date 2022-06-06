@@ -15,8 +15,12 @@ Il progetto si basa sulla realizzazione di un'applicazione per dispositivi mobil
 - [Backend Heroku](https://campettiamo.herokuapp.com/)
 
 ## Utenti con i quali è possibile usare API / front-end
-| Email | Password |
-|---|---|
-| mario.rossi@gmail.com | 12345 |
-| strade.otto@gmail.com | mtxNH2CbtD |
-| alberta.verdi@gmail.com | AccessoSegreto22 |
+| Email | Password | Tipologia |
+|---|---|---|
+| mario.rossi@gmail.com | 12345 | Utente |
+| strade.otto@gmail.com | mtxNH2CbtD | Utente |
+| alberta.verdi@gmail.com | AccessoSegreto22 | Utente |
+| luca.bianchi@gmail.com | CAMBIARE | Utente |
+| gianni.verdi@gmail.com | suPVu5ckA9 | Utente |
+| a.neroni95@gmail.com | 6C9pBp1WeC | Utente |
+| bepi.rossi@gmail.com | 12345 | Utente |
