@@ -42,7 +42,7 @@ Abbiamo diviso in categorie il lavoro fatto e per ognuno di esse abbiamo specifi
     - *GESTISCI DISPONIBILITÀ*
     - ~~*CONFERMA PRENOTAZIONE*~~ (Rimosso)
 
-Abbiamo impostato le `GITHUB ACTIONS (CICD)` per eseguire i test automaticamente ad ogni commit.
+Abbiamo impostato le [`GITHUB ACTIONS (CICD)`](https://github.com/amen-unitn/campettiamo-api/actions/workflows/node.js.yml) per eseguire i test automaticamente ad ogni commit.
 
 ## Sprint Planning
 
